@@ -1,10 +1,10 @@
 # Vex Arena
 
-Versão mais nova: **2026.12.28.2**
+Versão mais nova: **2026.12.28.3**
 
-### [⬇️ Baixar o APK](https://github.com/MRgithubprojects/VexArena-versoes/releases/download/v2026.12.28.2/VexArena.apk)
+### [⬇️ Baixar o APK](https://github.com/MRgithubprojects/VexArena-versoes/releases/download/v2026.12.28.3/VexArena.apk)
 
-Tutorial para quem está começando, chamar amigo direto para a sala, eventos de fim de semana com prêmios, boosters de XP e créditos, melhor jogada no fim da partida, avisos no celular e a skin Supremo Astral.
+Locutor com voz nas sequências de abates, sons de vitória e derrota, estatísticas de todos os jogadores, nota da partida que aumenta o prêmio e jogadas salvas para rever depois.
 
 Baixe, abra o arquivo e toque em instalar. Se já tem o jogo, ele instala por cima.
 
