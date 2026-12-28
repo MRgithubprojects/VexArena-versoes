@@ -1,10 +1,10 @@
 # Vex Arena
 
-Versão mais nova: **2026.12.27.2**
+Versão mais nova: **2026.12.27.3**
 
-### [⬇️ Baixar o APK](https://github.com/MRgithubprojects/VexArena-versoes/releases/download/v2026.12.27.2/VexArena.apk)
+### [⬇️ Baixar o APK](https://github.com/MRgithubprojects/VexArena-versoes/releases/download/v2026.12.27.3/VexArena.apk)
 
-12 pacotes visuais (Anjo, Demônio, Cowboy, Samurai e mais), com chapéus, asas, caudas e mascotes. Rankeada justa: todos lutam no nível 10.
+Skins de verdade chegaram! A primeira é o Ignis Xogum: armadura de samurai, elmo e manto de fogo. Veja na aba SKINS da loja.
 
 Baixe, abra o arquivo e toque em instalar. Se já tem o jogo, ele instala por cima.
 
